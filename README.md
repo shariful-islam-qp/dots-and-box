@@ -35,11 +35,11 @@ changes. To try it, use a separate port: `trunk serve --release --port 8091`.
 
 ## Deploy
 
-```sh
-trunk build --release
-```
+Every push to `main` is tested, built and deployed to
+<https://dots-and-boxes-rho.vercel.app> by `.github/workflows/deploy.yml`.
 
-Upload the `dist/` folder to any static host. It must be served over HTTPS,
+To host it elsewhere, run `trunk build --release` and upload the `dist/` folder
+to any static host. It must be served over HTTPS,
 otherwise phones won't enable offline support or full installation.
 
 ## Code
